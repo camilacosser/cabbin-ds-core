@@ -1,0 +1,13 @@
+<!--
+  Loads the brand faces referenced by the font tokens (--font-content =
+  Inter, --font-display = "Host Grotesk"). Storybook has no build step of
+  its own for this, so the playground pulls them from Google Fonts. Weights
+  match what the token scale exposes: Inter 400/600, Host Grotesk 400/700/800.
+  cabbin-app loads these itself (via next/font) — this file is Storybook-only.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;700;800&family=Inter:wght@400;600&display=swap"
+/>
