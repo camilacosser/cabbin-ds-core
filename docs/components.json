@@ -1,0 +1,100 @@
+{
+  "$comment": "Registry of every component in the DS. An agent MUST check this file before building a new component. Status values: 'planned' (a Figma design exists, no code built yet), 'in-review' (built, awaiting human sign-off in Storybook), 'stable' (reviewed, safe for the product to import).",
+  "components": [
+    {
+      "name": "Toggle",
+      "status": "in-review",
+      "path": "src/components/toggle"
+    },
+    {
+      "name": "SettingRow",
+      "status": "in-review",
+      "path": "src/components/setting-row"
+    },
+    {
+      "name": "SettingsSection",
+      "status": "in-review",
+      "path": "src/components/settings-section"
+    },
+    {
+      "name": "ButtonGroup",
+      "status": "in-review",
+      "path": "src/components/button-group"
+    },
+    {
+      "name": "BottomSheet",
+      "status": "in-review",
+      "path": "src/components/bottom-sheet"
+    },
+    {
+      "name": "CloseButton",
+      "status": "in-review",
+      "path": "src/components/close-button"
+    },
+    {
+      "name": "Button",
+      "status": "in-review",
+      "path": "src/components/button"
+    },
+    {
+      "name": "Avatar",
+      "status": "in-review",
+      "path": "src/components/avatar"
+    },
+    {
+      "name": "SectionHeader",
+      "status": "stable",
+      "path": "src/components/section-header"
+    },
+    {
+      "name": "TextField",
+      "status": "in-review",
+      "path": "src/components/text-field"
+    },
+    {
+      "name": "Select",
+      "status": "in-review",
+      "path": "src/components/select"
+    },
+    {
+      "name": "Chip",
+      "status": "in-review",
+      "path": "src/components/chip"
+    },
+    {
+      "name": "Toast",
+      "status": "in-review",
+      "path": "src/components/toast"
+    },
+    {
+      "name": "Dialog",
+      "status": "in-review",
+      "path": "src/components/dialog"
+    },
+    {
+      "name": "IconButton",
+      "status": "in-review",
+      "path": "src/components/icon-button"
+    },
+    {
+      "name": "UserAvatar",
+      "status": "in-review",
+      "path": "src/components/user-avatar"
+    },
+    {
+      "name": "IconNavButton",
+      "status": "in-review",
+      "path": "src/components/icon-nav-button"
+    },
+    {
+      "name": "MenuItem",
+      "status": "in-review",
+      "path": "src/components/menu-item"
+    },
+    {
+      "name": "PageHeader",
+      "status": "in-review",
+      "path": "src/components/page-header"
+    }
+  ]
+}
